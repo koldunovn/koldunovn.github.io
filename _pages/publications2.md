@@ -11,6 +11,8 @@ You can also find my articles on <i class="ai ai-google-scholar"></i> [my Google
 
 Preprints
 ===
+Kuznetsov, I., Pantiukhin, D., Hänzelmann, S., Wachsmann, F., Sølvsteen, J., Wiesmann, D., Jung, T., & **Koldunov, N.** (2026). From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences. arXiv. [https://doi.org/10.48550/arXiv.2611.25209](https://doi.org/10.48550/arXiv.2611.25209)
+
 Kuznetsov, I., Androsov, A., Pantiukhin, D., Wekerle, C., Danilov, S., Jung, T., & **Koldunov, N.** (2026). KELP v1.0: An agent-ready Lagrangian particle tracker for unstructured meshes and HEALPix grids. arXiv. [https://doi.org/10.48550/arXiv.2611.18528](https://doi.org/10.48550/arXiv.2611.18528)
 
 Cheedela, S. K., **Koldunov, N. V.**, Danilov, S., Streffing, J., Sidorenko, D., & Jung, T. (2026). FESOM2.8 in single precision: Climate fidelity over six decades and performance on CPUs and GPUs. arXiv. [https://doi.org/10.48550/arXiv.2611.11248](https://doi.org/10.48550/arXiv.2611.11248)
