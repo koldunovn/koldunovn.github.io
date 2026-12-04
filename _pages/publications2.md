@@ -11,6 +11,8 @@ You can also find my articles on <i class="ai ai-google-scholar"></i> [my Google
 
 Preprints
 ===
+Pantiukhin, D., Kuznetsov, I., Nowak, K., Shapkin, B., and **Koldunov, N.**: Language-model agents map and edit the weights of climate emulators, arXiv [preprint], [https://doi.org/10.48550/arXiv.2611.41428](https://doi.org/10.48550/arXiv.2611.41428), 2026.
+
 Koldunov, A., Danilov, S., **Koldunov, N.**, Beyer, S., Rackow, T., Cheedela, S. K., Müller, V., Sidorenko, D., Klocke, D., Ortega, P., Batlle Martín, M., Wedi, N., Kiszler, T., and Jung, T.: Mesoscale eddies in kilometre-scale coupled simulations of the Destination Earth Climate Digital Twin: a multi-model evaluation of IFS-FESOM2.5, IFS-NEMO4.0.7 and ICON 2025.04 against satellite altimetry, EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-6349](https://doi.org/10.5194/egusphere-2026-6349), 2026.
 
 Kuznetsov, I., Pantiukhin, D., Hänzelmann, S., Wachsmann, F., Sølvsteen, J., Wiesmann, D., Jung, T., & **Koldunov, N.** (2026). From FAIR to AWARE: Data Readiness for Agentic AI in the Earth Sciences. arXiv. [https://doi.org/10.48550/arXiv.2611.25209](https://doi.org/10.48550/arXiv.2611.25209)
