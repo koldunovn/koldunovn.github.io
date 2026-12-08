@@ -10,6 +10,12 @@ author_profile: true
 <div style="display: flex; flex-direction: column; gap: 20px;">
 
 <div style="display: flex; align-items: center;">
+    <img src="../images/claima.png" alt="CLAIMA" style="width: 200px; margin-right: 20px;">
+    <div><strong><a href="">CLAIMA</a></strong>: Climate AI Modelling and Analysis: In this project, we build a European AI-based digital twin platform for climate. AI emulators, downscaling models and foundation models are adapted to climate time scales, evaluated against physics-based models and observations, and brought together in an open platform that runs on EuroHPC infrastructure and works with Destination Earth. Use cases in climate science, maritime safety, energy and health check that the platform answers real questions from scientists and industry. I coordinate the project, which brings together 13 partners; AWI also leads the climate science use cases and the development of an LLM-based assistant that helps users set up, run and interpret simulations.
+</div>
+</div>
+
+<div style="display: flex; align-items: center;">
     <img src="../images/terradt.png" alt="TerraDT" style="width: 200px; margin-right: 20px;">
     <div><strong><a href="https://www.terradt.eu/">TerraDT</a></strong>: In this project, we aim to enhance the DestinE infrastructure by adding to and improving the existing Earth system components of DestinE Digital Twins, with a particular focus on the cryosphere and land surface. This will improve the reliability of the climate projections and impact assessments of DestinE. I lead Pillar 5 (Cryosphere, WP11-13) and serve as a member of the TerraDT Project Management Board.
 </div>
