@@ -35,7 +35,7 @@ Pantiukhin, D., Shapkin, B., Kuznetsov, I., Jung, T., & **Koldunov, N.** (2026).
 
 Ghosh, R., Cheedela, S. K., Beyer, S., **Koldunov, N.**, Berzina, S., Delpech, A., Loza, S., Wikramage, C., Libera, S., Aengenheyster, M., John, A., Remedio, A., Scholz, P., Sidorenko, D., Streffing, J., Wachsmann, F., and Jung, T.: Century-long kilometre-scale Ocean eddy-rich global climate simulation with the coupled IFS CY48R1 – FESOM 2.5 model, EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-1289](https://doi.org/10.5194/egusphere-2026-1289), 2026.
 
-Henn, B., Bretherton, C. S., **Kodunov, N.**, Lessig, C., Molina, M. J., Arcomano, T., Watt-Meyer, O., Couairon, G., Singh, R., Brunstein, R., Hasson, Y., Jost, A., Brenowitz, N., Manshausen, P., Cresswell-Clay, N., Durran, D., Hall, K. J. C., Yuval, J., Kochkov, D., Hoyer, S., & Lopez-Gomez, I. (2026). AIMIP Phase 1: systematic evaluations of AI weather and climate models. arXiv preprint arXiv:2605.06944. [https://arxiv.org/abs/2605.06944](https://arxiv.org/abs/2605.06944)
+Henn, B., Bretherton, C. S., **Koldunov, N.**, Lessig, C., Molina, M. J., Arcomano, T., Watt-Meyer, O., Couairon, G., Singh, R., Brunstein, R., Hasson, Y., Jost, A., Brenowitz, N., Manshausen, P., Cresswell-Clay, N., Durran, D., Hall, K. J. C., Yuval, J., Kochkov, D., Hoyer, S., & Lopez-Gomez, I. (2026). AIMIP Phase 1: systematic evaluations of AI weather and climate models. arXiv preprint arXiv:2605.06944. [https://arxiv.org/abs/2605.06944](https://arxiv.org/abs/2605.06944)
 
 Pantiukhin, Dmitrii, Ivan Kuznetsov, Boris Shapkin, Antonia Anna Jost, Thomas Jung, and **Nikolay Koldunov**. "A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives." arXiv preprint arXiv:2602.21351 (2026) [https://doi.org/10.48550/arXiv.2602.21351](https://doi.org/10.48550/arXiv.2602.21351).
 
@@ -45,6 +45,8 @@ Rackow, T., **Koldunov, N.**, Lessig, C., Sandu, I., Alexe, M., Chantry, M., Cla
 
 2026
 ====
+[88] Sidorenko, D., Beyer, S., Cheedela, S. K., Chen, J., Ghosh, R., Goessling, H. F., Jung, T., Koldunov, A., **Koldunov, N.**, Li, X., Losch, M., Loza, S. N., Müller, V., Rackow, T., Scholz, P., Sein, D. V., Sidorenko, V., Streffing, J., Wang, Q., & Danilov, S. (2026). Projected AMOC weakening linked to numerical rather than physical mixing. *Nature*. [https://doi.org/10.1038/s41586-026-11446-y](https://doi.org/10.1038/s41586-026-11446-y)
+
 [87] Kuznetsov, I., J. Grassi, D. Pantiukhin, B. Shapkin, T. Jung, and **N. Koldunov**, 2026: Climate Knowledge in Large Language Models. *Artif. Intell. Earth Syst.*, , e260017, [https://doi.org/10.1175/AIES-D-26-0017.1](https://doi.org/10.1175/AIES-D-26-0017.1), in press.
 
 [86] Dueben, P., Bauer, P., Fuhrer, O., **Koldunov, N.**, & Kristiansen, J. (2026). Machine learning is revolutionizing weather forecasting - the next step is a change in *how* we work. *Journal of the European Meteorological Society*, volume 5, 100050. [https://doi.org/10.1016/j.jemets.2026.100050](https://doi.org/10.1016/j.jemets.2026.100050)
