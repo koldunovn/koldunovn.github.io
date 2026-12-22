@@ -11,6 +11,8 @@ You can also find my articles on <i class="ai ai-google-scholar"></i> [my Google
 
 Preprints
 ===
+Remedio, A. R., Pantiukhin, D., Kuznetsov, I., Rajput, M. M., Beyer, S., Cheedela, S. K., Ghosh, R., Jung, T., & **Koldunov, N.** (2026). Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble. arXiv. [https://doi.org/10.48550/arXiv.2612.33615](https://doi.org/10.48550/arXiv.2612.33615)
+
 Wachsmann, F., Wickramage, C., Hager, U., Kindermann, S., Thiemann, H., Peters-von Gaehlen, K., **Koldunov, N.**, Kroeger, J., Rackow, T., Jung, T., Fiévet, R., Ghosh, R., and Aengenheyster, M.: The EERIE Cloud – Cloudifying Earth System Model Output, EGUsphere [preprint], [https://doi.org/10.5194/egusphere-2026-6548](https://doi.org/10.5194/egusphere-2026-6548), 2026.
 
 Pantiukhin, D., Kuznetsov, I., Nowak, K., Shapkin, B., and **Koldunov, N.**: Language-model agents map and edit the weights of climate emulators, arXiv [preprint], [https://doi.org/10.48550/arXiv.2611.41428](https://doi.org/10.48550/arXiv.2611.41428), 2026.
